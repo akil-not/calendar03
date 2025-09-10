@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Weekday Calendar</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f9f9f9;
+      background-image: url(image/IMG_0035-1-696x862.jpeg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      padding: 20px;
+      margin-bottom: 300px;
+    }
+    .year {
+  font-size: 5rem;
+  text-align: center;
+  color: #db9376;
+  text-shadow: 0 0 10px #e0aa78, 0 0 20px #e7ab50, 0 0 40px #ddbd99;
+  animation: bounceIn 1s ease-out, pulseGlow 2s infinite;
+}
+
+  /* Bounce-in entrance */
+  @keyframes bounceIn {
+    0% {
+      transform: scale(0.3);
+      opacity: 0;
+    }
+    50% {
+      transform: scale(1.05);
+      opacity: 1;
+    }
+    70% {
+      transform: scale(0.9);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  /* Glowing pulse */
+  @keyframes pulseGlow {
+    0%, 100% {
+      text-shadow: 0 0 10px #ffffff, 0 0 20px #fce2cc, 0 0 40px #e9eec0;
+    }
+    50% {
+      text-shadow: 0 0 20px #cec070, 0 0 30px #6d0505, 0 0 60px #e9d5aa;
+    }
+  }
+
+    .calendar-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .month {
+      background-color: #cccccc77;
+      border: 1px solid #cccccc7e;
+      border-radius: 8px;
+      width: 400px;
+      padding: 10px;
+      box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    }
+
+    .month h3 {
+      text-align: center;
+      color: #ccc;
+      margin-bottom: 10px;
+      opacity: 0.9;
+    }
+
+    .weekdays {
+      display: grid;
+      grid-template-columns: repeat(7, 20fr);
+      font-weight: bold;
+      font-size: 20px;
+      color: #ccc;
+      text-align: center;
+      margin-bottom: 5px;
+    }
+
+    .days {
+      display: grid;
+      grid-template-columns: repeat(7, 20fr);
+      gap: 4px;
+      font-size: 15px;
+      text-align: center;
+    }
+
+    .day {
+      padding: 4px;
+      background: #cecece;
+      border-radius: 4px;
+    }
+    .day:hover{
+        background-color: rgb(0, 0, 0);
+        color: #ccc;
+
+    }
+
+
+    .holiday {
+    position: relative;
+    background: #fa8888d8;
+    border-radius: 4px;
+    cursor: pointer;
+    transition:0.3s;
+    }
+
+.holiday:hover {
+  background: #ffcccc;
+}
+
+.popover {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 220px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 10px;
+  z-index: 10;
+}
+
+.popover img {
+  width: 100%;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.holiday:hover .popover {
+  display: block;
+}
+
+
+  </style>
+</head>
+<body>
+    <h1 class="year">2026</h1>
+  <div class="calendar-container">
+  <!-- January 2026 -->
+  <div class="month">
+    <h3>January</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day"></div> 
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="holiday">
+        1
+        <div class="popover"><img src="image/Fireworks_on_New_Year's_Eve_in_a_small_Swabian_village_(1),_brightened.jpg">
+          <h3>New year 2026</h3>
+      <p>New Year's Day is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+    </div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="holiday">
+        16
+        <div class="popover"><img src="image/isra-miraj-canada.jpg">
+          <h3>Lailatul Isra Wal Mi Raj</h3>
+      <p>Lailatul Isra Wal Mi Raj is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="holiday">
+        23
+        <div class="popover"><img src="image/Malolosrepublic.jpeg">
+          <h3>First Philippine Republic Day</h3>
+      <p>Special working holidays are proclaimed by the President or by Congress and are considered as ordinary working days.</p></div>
+      </div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+      <div class="day">31</div>
+    </div>
+  </div>
+  <div class="calendar-container">
+  <!--Feb-->
+  <div class="month">
+    <h3>February</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="holiday">
+        17
+        <div class="popover"><img src="image/chnewyearphilippines.jpg">
+          <h3>Lunar New Year's Day</h3>
+      <p>Lunar New Year's Day is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="holiday">
+        18
+        <div class="popover"><img src="image/ramadan.png">
+          <h3>Ramadan</h3>
+      <p>Ramadan Start is not a public holiday. Businesses have normal opening hours.</p></div>
+      </div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="holiday">
+        25
+        <div class="popover"><img src="image/edsa-revolution-1986-govph-file-20160224_30537CF472554420B2D82CD8DDD40DBF.webp">
+          <h3>People Power</h3>
+      <p>People Power Anniversary is not a public holiday. Businesses have normal opening hours.</p></div>
+      </div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+    </div>
+  </div>
+</div>
+  <!--Mar-->
+<div class="month">
+    <h3>March</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="holiday">
+        20
+        <div class="popover"><img src="image/eid-ul-fitr-food.jpg">
+          <h3>Eidul-Fitar</h3>
+      <p>is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+
+      </div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+      <div class="day">31</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>April</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day">1</div>
+      <div class="holiday">
+        2
+        <div class="popover"><img src="image/maundythursdayphilippines.jpg">
+          <h3>Maundy Thursday</h3>
+      <p>Maundy Thursday is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="holiday">
+        3
+        <div class="popover"><img src="image/goodfridayphilippines.jpg">
+          <h3>Good Friday</h3>
+      <p>Good Friday is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="holiday">
+        4
+        <div class="popover"><img src="image/mary-holding-jesus.jpg">
+          <h3>Black Saturday</h3>
+      <p>Black Saturday is a public holiday. It is a day off for the general population, and schools and most businesses are closed. In 2026, it falls on a Saturday, and some businesses may choose to follow Saturday opening hours.</p></div>
+      </div>
+      <div class="holiday">
+        5
+        <div class="popover"><img src="image/sunrise-cross-mountain-view.jpg">
+          <h3>Black Saturday</h3>
+      <p>Black Saturday is a public holiday. It is a day off for the general population, and schools and most businesses are closed. In 2026, it falls on a Saturday, and some businesses may choose to follow Saturday opening hours.</p></div>
+      </div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="holiday">
+        9
+        <div class="popover"><img src="image/dayofvalor.jpg">
+        <h3>The Day of Valor</h3>
+      <p>The Day of Valor is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>May</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="holiday">
+        1
+        <div class="popover"><img src="image/women-parade-signs.jpg">
+        <h3>Labor Day</h3>
+      <p>Labor Day is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="holiday">
+        27
+        <div class="popover"><img src="image/sacrifice-sheep.jpg">
+        <h3>Eid al-Adha (Feast of the Sacrifice)</h3>
+      <p>Eid al-Adha (Feast of the Sacrifice) is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="holiday">
+        28
+        <div class="popover"><img src="image/sacrifice-sheep.jpg">
+        <h3>Eid al-Adha Day 2</h3>
+      <p>Eid al-Adha Day 2 is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+      <div class="day">31</div>
+
+      
+    </div>
+  </div>
+  <div class="month">
+    <h3>June</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="holiday">
+        12
+        <div class="popover"><img src="image/philippines-flag.jpg">
+        <h3>Independece Day</h3>
+      <p>Independence Day is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="holiday">
+        17
+        <div class="popover"><img src="image/lantern-outside-dusk.jpg">
+        <h3>Amun Jadid</h3>
+      <p>Amun Jadid is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="holiday">
+        21
+        <div class="popover"><img src="image/june-solstice-dark.png">
+        <h3>June Solstice</h3>
+      <p>There are two solstices every year: one in June and one in December. The June solstice marks the longest day north of the equator and the shortest day in the south.</p></div>
+      </div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>July</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+      <div class="day">31</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>August</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="holiday">
+        21
+        <div class="popover"><img src="image/ninoy2023-jpg.webp">
+        <h3>Ninoy Aquino Day</h3>
+      <p>Ninoy Aquino Day is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="holiday">
+        26
+        <div class="popover"><img src="image/prophets-day.jpg">
+        <h3>Maulid un-Nabi</h3>
+      <p>Maulid un-Nabi is a public holiday. It is a day off for the general population, and schools and most businesses are closed.</p></div>
+      </div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+      <div class="day">31</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>September</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="holiday">
+        3
+        <div class="popover"><img src="image/download.jpg">
+        <h3>Yamashita Surrender Day</h3>
+      <p>Yamashita Surrender Day is not a public holiday. Businesses have normal opening hours.</p></div>
+      </div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="holiday">
+        8
+        <div class="popover"><img src="image/Nativity-Of-Mary-iStock-1353467431.jpg">
+        <h3>Feast of the Nativity of Mary</h3>
+      <p>Feast of the Nativity of Mary is not a public holiday. Businesses have normal opening hours.</p></div>
+      </div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="holiday">
+        23
+        <div class="popover"><img src="image/september-equinox-dark.png">
+        <h3>The September Equinox</h3>
+      <p>There are two equinoxes every year: one in September and one in March. In September, the Sun crosses the equator from north to south.</p></div>
+      </div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>October</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day"></div>
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+      <div class="day">31</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>Novermber</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="holiday">
+        1
+        <div class="popover"><img src="image/istock-1205713173.jpg">
+        <h3>All Saints' Day</h3>
+      <p>All Saints' Day is a celebration of all Christian saints, particularly those who have no special feast days of their own, in many Roman Catholic, Anglican and Protestant churches</p></div>
+      </div>
+      <div class="holiday">
+        2
+        <div class="popover"><img src="image/all-souls-global.jpg">
+        <h3>All Souls’ Day</h3>
+      <p>All Souls’ Day is a day of alms giving and prayers for the dead. The intent is for the living to assist those in purgatory.</p></div>
+      </div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="holiday">
+        7
+        <div class="popover"><img src="image/Sheikh-Karimul-Makhdum-Day.jpg">
+        <h3>Sheikh Karim’ul Makhdum Day</h3>
+      <p>Sheikh Karim’ul Makhdum Day is not a public holiday. Businesses have normal opening hours.</p></div>
+      </div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day">24</div>
+      <div class="day">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+    </div>
+  </div>
+  <div class="month">
+    <h3>December</h3>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div class="days">
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day">3</div>
+      <div class="day">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="holiday">
+        8
+        <div class="popover"><img src="image/immaculate-conception-global.jpg">
+        <h3>Feast of the Immaculate Conception</h3>
+      <p>This day is a holy day of obligation in which many Christians, particularly of the Catholic faith, attend special church services for this occasion.s</p></div>
+      </div>
+      <div class="day">9</div>
+      <div class="day">10</div>
+      <div class="day">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day">17</div>
+      <div class="day">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="holiday">
+        22
+        <div class="popover"><img src="image/december-solstice-dark.png">
+        <h3>December Solstice</h3>
+      <p>There are two solstices every year: one in December and one in June. The December solstice marks the shortest day north of the equator and the longest day in the south.</p></div>
+
+      </div>
+      <div class="day">23</div>
+      <div class="holiday">
+        24
+        <div class="popover"><img src="image/istock-1054612438.jpg">
+        <h3>Christmas Eve</h3>
+      <p>Christmas Eve, which is the day before Christmas Day, is celebrated in many countries worldwide.</p></div>
+      </div>
+      <div class="holiday">
+        25
+        <div class="popover"><img src="image/filipinoxmas_church.avif">
+        <h3>Christmas Day</h3>
+      <p>Christmas Day, on December 25, is one of the most festive Christian holidays in many countries around the world. It celebrates Jesus' birth.s</p></div>
+      </div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="holiday
+      ">
+        30
+        <div class="popover"><img src="image/119th_Rizal_Day_commemoration.jpg">
+        <h3>Rizal Day</h3>
+      <p>December 30 is Rizal Day in the Philippines because it is the anniversary of the execution of Dr. Jose Rizal, the national hero of the Philippines, in 1896</p></div>
+      </div>
+      <div class="holiday">
+        31
+        <div class="popover"><img src="image/30xp-newyearseve-oz-videoSixteenByNineJumbo1600.jpg">
+        <h3>New Year's Eve</h3>
+      <p>New Year's Eve in the Philippines: A Cultural Celebration of Bisperas ng Bagong Taon</p></div>
+      </div>
+    </div>
+  </div>
+
+
+</div>
+
+
+
+
+
+</div>
+    
+</body>
+</html>
